@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-core
+langchain-experimental
+sentence-transformers
+ollama
+faiss-cpu
+streamlit
+numpy
+pandas
+pickle5
